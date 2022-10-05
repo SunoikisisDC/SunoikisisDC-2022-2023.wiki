@@ -1,5 +1,7 @@
 ## Sunoikisis Digital Classics, Autumn 2022 programme
 
+**Convened by Monica Berti and Gabriel Bodard**
+
 All sessions start at 17:15 CET/16:15 GMT and last for approx 90 minutes.
 
 1. Thu, Nov 3, 2022, tba
