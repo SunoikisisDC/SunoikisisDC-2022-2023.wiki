@@ -4,9 +4,11 @@
 
 All sessions start at 17:15 CET/16:15 GMT and last for approx 90 minutes.
 
+(NB: session 3 is a Wednesday afternoon, unlike all other sessions on Thursdays.)
+
 1. Thu, Nov 3, 2022, tba
 1. Thu, Nov 10, 2022, tba
-1. Thu, Nov 17, 2022, tba
+1. Wed, Nov 16, 2022, tba
 1. Thu, Nov 24, 2022, tba
 1. Thu, Dec 8, 2022, tba
 
