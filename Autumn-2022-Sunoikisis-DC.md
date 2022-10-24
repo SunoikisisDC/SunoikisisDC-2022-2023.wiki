@@ -4,7 +4,7 @@
 
 All sessions start at 17:15 CET/16:15 GMT and last for approx 90 minutes.
 
-(NB: session 3 is a Wednesday afternoon, unlike all other sessions on Thursdays.)
+(NB: session 3 is a Wednesday, and session 4 a Tuesday, unlike most sessions that are on Thursdays.)
 
 1. Thu, Nov 3, 2022, [Learning Greek and Latin with Treebanking](Learning-Greek-and-Latin-with-Treebanking) (Vanessa Gorman, Robert Gorman)
 1. Thu, Nov 10, 2022, [Contributing Apparatus corrections to Papyri.info](Contributing-Apparatus-corrections-to-Papyri-info) (Gabriel Bodard, Lucia Vannini, Marja Vierros)
