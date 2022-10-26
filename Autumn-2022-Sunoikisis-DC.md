@@ -6,7 +6,7 @@ All sessions start at 17:15 CET/16:15 GMT and last for approx 90 minutes.
 
 (NB: session 3 is a Wednesday, and session 4 a Tuesday, unlike most sessions that are on Thursdays.)
 
-1. Thu, Nov 3, 2022, [Learning Greek and Latin with Treebanking](Learning-Greek-and-Latin-with-Treebanking) (Vanessa Gorman, Robert Gorman)
+1. Thu, Nov 3, 2022, [Learning Greek and Latin with Treebanks](Learning-Greek-and-Latin-with-Treebanks) (Vanessa Gorman, Robert Gorman)
 1. Thu, Nov 10, 2022, [Contributing Apparatus corrections to Papyri.info](Contributing-Apparatus-corrections-to-Papyri-info) (Gabriel Bodard, Lucia Vannini, Marja Vierros)
 1. Wed, Nov 16, 2022, [Editing MediaWiki and the Digital Classicist Wiki](Editing-MediaWiki-and-the-Digital-Classicist-Wiki) (Gabriel Bodard, Rosita Lorito, Paolo Monella)
 1. Tue, Nov 22, 2022, [Contributing to Ancient Linguistic Annotation Projects](Contributing-to-Ancient-Linguistic-Annotation-Projects) (Francesca Dell-Oro, Francesco Mambrini)
