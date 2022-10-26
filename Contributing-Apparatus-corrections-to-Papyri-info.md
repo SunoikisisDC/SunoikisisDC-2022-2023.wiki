@@ -1,5 +1,5 @@
 ## SunoikisisDC Digital Classics, Autumn 2022
-## Session 1: [Contributing Apparatus corrections to Papyri.info](https://github.com/SunoikisisDC/SunoikisisDC-2022-2023/wiki/Contributing-Apparatus-corrections-to-Papyri-info)
+## Session 1: Contributing Apparatus corrections to Papyri.info
 
 Thursday November 3, 2022, starting at 16:00 GMT = 17:00 CET (for 90 minutes)
 
