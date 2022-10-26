@@ -1,0 +1,26 @@
+## SunoikisisDC Digital Classics, Autumn 2022
+## Session 5: Using and Editing Wikidata
+
+Thursday December 8, 2022, starting at 16:00 GMT = 17:00 CET (for 90 minutes)
+
+**Convenors**: Monica Berti (University of Leipzig), Shani Evanstein Sigalov ()
+
+**Youtube link**: tba
+
+**Slides**: tba
+
+### Outline
+
+…
+
+### Suggested readings
+
+* …
+
+### Other resources
+
+* …
+
+### Exercise
+
+tba
