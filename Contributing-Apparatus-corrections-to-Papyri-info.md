@@ -1,7 +1,7 @@
 ## SunoikisisDC Digital Classics, Autumn 2022
-## Session 1: Contributing Apparatus corrections to Papyri.info
+## Session 2: Contributing Apparatus corrections to Papyri.info
 
-Thursday November 3, 2022, starting at 16:00 GMT = 17:00 CET (for 90 minutes)
+Thursday November 10, 2022, starting at 16:00 GMT = 17:00 CET (for 90 minutes)
 
 **Convenors**: Gabriel Bodard (University of London), Lucia Vannini (University of London), Marja Vierros (University of Helsinki)
 
