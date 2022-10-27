@@ -5,7 +5,7 @@ Thursday November 10, 2022, starting at 16:00 GMT = 17:00 CET (for 90 minutes)
 
 **Convenors**: Gabriel Bodard (University of London), Lucia Vannini (University of London), Marja Vierros (University of Helsinki)
 
-**Youtube link**: tba
+**Youtube link**: https://youtu.be/p4yratiNSw4
 
 **Slides**: tba
 
