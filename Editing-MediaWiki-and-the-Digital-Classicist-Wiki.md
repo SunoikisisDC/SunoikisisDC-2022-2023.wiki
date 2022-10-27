@@ -11,11 +11,11 @@ Wednesday November 16, 2022, starting at 16:00 GMT = 17:00 CET (for 90 minutes)
 
 ### Outline
 
-…
+This session introduces the concept of wiki editing using the MediaWiki software (used by the famous Wikipedia, edited tens of thousands of times per day, and many other projects). When editing a collaborative and participatory project such as Wikipedia, a user needs to consider content, style, technology and the engagement with the user-community who vet new contributions. We focus on a smaller project, the [Digital Classicist Wiki](https://wiki.digitalclassicist.org/Main_Page), which collects reports and short reviews of digital projects, tool, and other resources relating to the study of the ancient world,
 
 ### Suggested readings
 
-* …
+* Mahony, S., 2011. Research communities and open collaboration: the example of the Digital Classicist wiki. _Digital Medievalist_ 6. Available: http://doi.org/10.16995/dm.26
 
 ### Other resources
 
