@@ -11,7 +11,7 @@ Thursday November 10, 2022, starting at 16:00 GMT = 17:00 CET (for 90 minutes)
 
 ### Outline
 
-…
+This session introduces the [Papyri.info](https://papyri.info/) platform for publishing, editing and searching ancient Greek papyrological texts online, and in particular the editorial interface (“Papyrological Editor”). 
 
 ### Suggested readings
 
