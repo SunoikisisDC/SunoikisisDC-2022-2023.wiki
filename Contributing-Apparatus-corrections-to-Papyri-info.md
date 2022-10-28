@@ -24,6 +24,7 @@ This session introduces the [Papyri.info](https://papyri.info/) platform for pub
 ### Other resources
 
 * [Papyri.info](https://papyri.info/)
+* [_Berichtigungsliste_ research project] (https://www.universiteitleiden.nl/en/research/research-projects/humanities/berichtigungsliste)
 
 ### Exercise
 
