@@ -16,7 +16,7 @@ This session introduces the [Papyri.info](https://papyri.info/) platform for pub
 ### Suggested readings
 
 * Ryan Baumann. 2013. "The Son of Suda On-Line." In ed. Dunn & Mahony _The Digital Classicist 2013._ BICS Supplement 122. Pp. 91–106. Available: https://hdl.handle.net/10161/8414
-* Nicola Reggiani. 2017. “8.5 The Papyrological Editor.” In _Digital Papyrology I. Methods, Tools and Trends._ Pp. 232–240. De Gruyter. Available: https://doi.org/10.1515/9783110547474-008
+* Nicola Reggiani. 2017. "4.5 Indexes of emendations.", “8.5 The Papyrological Editor.” In _Digital Papyrology I. Methods, Tools and Trends._ Pp. 134-136, 232–240. De Gruyter. Available: https://doi.org/10.1515/9783110547474
 * Joshua Sosin. 2010. "Digital Papyrology." _Stoa Review_ (2010). Available: https://blog.stoa.org/archives/1263
 * Joanne Vera Stolk. 2018. “Encoding Linguistic Variation in Greek Documentary Papyri: The Past, Present and Future of Editorial Regularization.” in ed. Reggiani _Digital Papyrology II. Case Studies on the Digital Edition of Ancient Greek Papyri_ pp. 119–138. De Gruyter. Available: https://doi.org/10.1515/9783110547450-007
 * Lucia Vannini. 2018. "Review of Papyri.info". _RIDE_ 9 (2018). Available: https://doi.org/10.18716/ride.a.9.4
@@ -24,7 +24,7 @@ This session introduces the [Papyri.info](https://papyri.info/) platform for pub
 ### Other resources
 
 * [Papyri.info](https://papyri.info/)
-* _Berichtigungsliste_ research project [web page](https://www.universiteitleiden.nl/en/research/research-projects/humanities/berichtigungsliste)
+* _Berichtigungsliste_ (BL) research project [web page](https://www.universiteitleiden.nl/en/research/research-projects/humanities/berichtigungsliste)
 
 ### Exercise
 
