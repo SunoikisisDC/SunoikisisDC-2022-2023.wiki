@@ -11,7 +11,9 @@ Tuesday November 22, 2022, starting at 16:00 GMT = 17:00 CET (for 90 minutes)
 
 ### Outline
 
-After having outlined the WoPoss project aiming at the description of modality in the Latin language, automatic and manual annotation of a Latin work (Satyricon) is presented. First, we focus on the automatic annotation of lemmas, parts of speech (henceforth PoS) and morphological analysis. Then we outline the manual annotation of a modal passage according to a simplified version of the WoPoss Guidelines (Dell’Oro 2022). The search interface to query the corpus will be also briefly presented ([https://woposs.unine.ch/form.html](https://woposs.unine.ch/form.html)).
+This session introduces two approaches to creating linguistic annotations of ancient texts. The first part gives an overview to [Universal Dependencies](https://universaldependencies.org/) (UD), the most important cross-linguistic standard for morphosyntactic annotation. The session includes a short introduction, followed by a longer practical session dedicated to treebanks for ancient languages, tools for automatic annotation, and tools for querying UD corpora.
+
+The second part outlines the [WoPoss project](https://woposs.unine.ch/), aiming at the description of modality in the Latin language, and presents automatic and manual annotation of a Latin work (Satyricon). First, we focus on the automatic annotation of lemmas, parts of speech (henceforth PoS) and morphological analysis. Then we outline the manual annotation of a modal passage according to a simplified version of the WoPoss Guidelines (Dell’Oro 2022). The search interface to query the corpus will be also briefly presented ([https://woposs.unine.ch/form.html](https://woposs.unine.ch/form.html)).
 
 ### Suggested readings
 
@@ -19,6 +21,9 @@ After having outlined the WoPoss project aiming at the description of modality i
 
 ### Other resources
 
+* [UDPipe](https://ufal.mff.cuni.cz/udpipe/2)
+* [PML tree query](https://ufal.mff.cuni.cz/pmltq)
+* [UDEasy](https://unipv-larl.github.io/udeasy/)
 * Dell’Oro, Francesca. 2022. WoPoss guidelines for annotation. Revised version. Swiss National Science Foundation. DOI: https://doi.org/10.5281/zenodo.6417878
 
 ### Exercise
