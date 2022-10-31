@@ -24,10 +24,10 @@ This session discusses the use of Treebanks (morpho-syntactically annotated sent
    * Latin Guidelines: https://github.com/PerseusDL/treebank_data/blob/master/v1/latin/docs/guidelines.pdf
    * Ancient Greek Guidelines: https://github.com/PerseusDL/treebank_data/blob/master/AGDT2/guidelines/Greek_guidelines.md
 * [Log into Arethusa via Perseids](https://sosol.perseids.org/sosol/)
+* “Reading Ancient Greek in the Digital Age” (beginning Greek class) by Vanessa Gorman https://vgorman1.github.io/Greek-Language-Class/ (including the [YouTube playlist](https://www.youtube.com/channel/UCuG1kAJT77ib5KESRHz-BCQ/playlists))
 * Video tutorials: 
    * [Treebanking tutorial](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DC-Session-6-Treebanking-1) (by Vanessa Gorman and Polina Yordanova, SunoikisisDC 2020)
    * [Treebanking with Arethusa I](https://www.youtube.com/watch?v=FbRRoVnVuDs) and [Treebanking with Arethusa II](https://www.youtube.com/watch?v=hp-bhasd96g)
-   * “Reading Ancient Greek in the Digital Age” (beginning Greek class) by Vanessa Gorman https://vgorman1.github.io/Greek-Language-Class/ (including the [YouTube playlist](https://www.youtube.com/channel/UCuG1kAJT77ib5KESRHz-BCQ/playlists))
    * [Vanessa Gorman's Treebanking playlist](https://www.youtube.com/playlist?list=PLZUQZ95zNNL8S4NrfT7KgdlmtBEgHIq5D)
 
 ### Exercise
