@@ -11,7 +11,7 @@ Thursday December 8, 2022, starting at 16:00 GMT = 17:00 CET (for 90 minutes)
 
 ### Outline
 
-…
+This session introduces WikiData, the community-edited Linked Open Data knowledge base that (among other things) serves as the spine of the WikiMedia family of resources, most famously Wikipedia. We discuss the uses of Wikidata as a source of data and media, and address some of the considerations (including intellectual, social, technical and ethical) to be kept in mind when contributing or editing Wikidata content.
 
 ### Suggested readings
 
