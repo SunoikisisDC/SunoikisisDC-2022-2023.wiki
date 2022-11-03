@@ -2,7 +2,7 @@
 
 **Convened by Monica Berti and Gabriel Bodard**
 
-All sessions start at 17:15 CET/16:15 GMT and last for approx 90 minutes.
+All sessions start at 17:00 CET/16:00 GMT and last for approx 90 minutes.
 
 (NB: session 3 is a Wednesday, and session 4 a Tuesday, unlike most sessions that are on Thursdays.)
 
