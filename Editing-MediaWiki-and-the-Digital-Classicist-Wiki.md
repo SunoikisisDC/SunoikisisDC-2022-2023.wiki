@@ -20,6 +20,7 @@ This session introduces the concept of wiki editing using the MediaWiki software
 ### Other resources
 
 * [Digital Classicist Wiki](https://wiki.digitalclassicist.org/)
+* [MediaWiki formatting help](https://www.mediawiki.org/wiki/Help:Formatting)
 
 ### Exercise
 
