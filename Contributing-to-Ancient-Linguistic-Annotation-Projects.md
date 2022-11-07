@@ -33,7 +33,7 @@ The second part outlines the [WoPoss project](https://woposs.unine.ch/), aiming 
 It is possible to contribute to the WoPoss corpus in two ways, as shown by the exercises that will be suggested in the session.
 
 1. You can correct the results of the automatic annotation (lemmas, PoS and morphological analysis). If you want to try it during or after the session, you will need to create a GitHub account ([https://github.com/](https://github.com/)).
-2. You can also try to annotate a modal passage by yourself. In this case, you will need an Inception account. Just ask the WoPoss tema to create one for you (write to francesca.delloro@unine.ch) before or after the session. Your contribution will be recognised in the file description.
+2. You can also try to annotate a modal passage by yourself. In this case, you will need an Inception account. Just ask the WoPoss team to create one for you (write to francesca.delloro@unine.ch) before or after the session. Your contribution will be recognised in the file description.
 
 **Exercise 2 (tba)**
 
