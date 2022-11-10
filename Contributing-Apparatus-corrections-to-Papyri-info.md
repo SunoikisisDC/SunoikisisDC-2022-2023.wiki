@@ -24,6 +24,7 @@ This session introduces the [Papyri.info](https://papyri.info/) platform for pub
 ### Other resources
 
 * Papyri.info [home page](https://papyri.info)
+* Papyri.info's [directions](https://papyri.info/docs/leiden_plus#berichtigungliste-corrections) for contributing Berichtigungliste Corrections
 * _Berichtigungsliste_ (BL) research project [web page](https://www.universiteitleiden.nl/en/research/research-projects/humanities/berichtigungsliste)
 
 ### Exercise
