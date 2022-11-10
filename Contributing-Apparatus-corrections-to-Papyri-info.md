@@ -26,6 +26,7 @@ This session introduces the [Papyri.info](https://papyri.info/) platform for pub
 * Papyri.info [home page](https://papyri.info)
 * Papyri.info's [directions](https://papyri.info/docs/leiden_plus#berichtigungliste-corrections) for contributing _Berichtigungliste_ Corrections
 * [BL XII entries](https://docs.google.com/spreadsheets/d/1gPpktTGV8Yt6mG3BS7lKkQnVqkiPQI7Ej_mT73yQp10/edit#gid=0) already in Papyri.info
+* [Electronic edition of BL 12](https://beehive.zaw.uni-heidelberg.de/bl/12)
 * _Berichtigungsliste_ (BL) research project [web page](https://www.universiteitleiden.nl/en/research/research-projects/humanities/berichtigungsliste)
 
 ### Exercise
