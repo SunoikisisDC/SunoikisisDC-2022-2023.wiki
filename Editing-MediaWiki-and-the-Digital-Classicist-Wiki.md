@@ -3,7 +3,7 @@
 
 Wednesday November 16, 2022, starting at 16:00 GMT = 17:00 CET (for 90 minutes)
 
-**Convenors**: Gabriel Bodard (University of London), Rosa Lorito (Liceo Classico, Castelvetrano), Paolo Monella (La Sapienza University of Rome)
+**Convenors**: Gabriel Bodard (University of London), Rosa Lorito (Liceo Classico "G. Pantaleo", Castelvetrano (TP)), Paolo Monella (La Sapienza University of Rome)
 
 **Youtube link**: https://youtu.be/BIe1DUburi8
 
