@@ -1,5 +1,5 @@
 ## SunoikisisDC Digital Classics, Autumn 2022
-## Session 3: Editing MediaWiki and the Digital Classicist Wiki
+## Session 3: Using and Editing the Digital Classicist Wiki
 
 Wednesday November 16, 2022, starting at 16:00 GMT = 17:00 CET (for 90 minutes)
 
