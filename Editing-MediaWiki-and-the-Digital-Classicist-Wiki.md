@@ -25,7 +25,7 @@ This session introduces the concept of wiki editing using the MediaWiki software
 
 ### Exercise
 
-1. Write to one of the [Administrators]() of the DigiClass Wiki and request an account on the wiki. You will need a real name, and an academic affiliation or endorsement may speed up the process (but is not required).
+1. Write to one of the [Administrators](https://wiki.digitalclassicist.org/Members#Administrators) of the DigiClass Wiki and request an account on the wiki. You will need a real name, and an academic affiliation or endorsement may speed up the process (but is not required).
 1. You may either choose one of the projects below (which as of November 2022 had no page in the DigiClass Wiki) or pick another project that you know of. Check that a page does not already exist by searching for the exact title of the project.
    * [Corpus Grammaticorum Latinorum](https://htldb.huma-num.fr/exist/apps/cgl)
    * [Patrimonivm EpiDoc Converter](https://patrimonium.huma-num.fr/atlas/epidoc-converter/)
