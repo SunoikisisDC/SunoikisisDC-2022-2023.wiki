@@ -16,7 +16,8 @@ This session discusses the use of Treebanks (morpho-syntactically annotated sent
 ### Suggested readings
 
 * Mambrini, F. 2016. "The Ancient Greek Dependency Treebank: Linguistic Annotation in a Teaching Environment." In Romanello M. & Bodard G, Digital Classics Outside the Echo-Chamber. London: Ubiquity Press. Available: https://doi.org/10.5334/bat.f
-* Smith, Neel, 2016. "Morphological Analysis of Historical Languages." _Bulletin of the Institute of Classical Studies_ 59.2, 89–102. Available: https://onlinelibrary.wiley.com/doi/10.1111/j.2041-5370.2016.12040.x 
+* Smith, Neel, 2016. "Morphological Analysis of Historical Languages." _Bulletin of the Institute of Classical Studies_ 59.2, 89–102. Available: https://onlinelibrary.wiley.com/doi/10.1111/j.2041-5370.2016.12040.x
+* Marie-Catherine de Marneffe, Christopher D. Manning, Joakim Nivre, Daniel Zeman. 2021. "Universal Dependencies." _Computational Linguistics_ 47-2, 255–308. DOI: https://doi.org/10.1162/coli_a_00402 (esp. first 2 sections - pp. 255-286)
 
 ### Other resources
 
