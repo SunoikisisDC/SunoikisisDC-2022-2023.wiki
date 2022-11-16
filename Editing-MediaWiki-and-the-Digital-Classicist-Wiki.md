@@ -7,7 +7,7 @@ Wednesday November 16, 2022, starting at 16:00 GMT = 17:00 CET (for 90 minutes)
 
 **Youtube link**: https://youtu.be/BIe1DUburi8
 
-**Slides**: tba
+**Slides**: [Combined slides](https://github.com/SunoikisisDC/SunoikisisDC-2022-2023/raw/main/slides/autumn/3_Editing%20the%20Digital%20Classicist%20Wiki.pdf) (PDF)
 
 ### Outline
 
