@@ -30,7 +30,7 @@ This session introduces [Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_P
 > > * Why was it created? Answering needs
 > > * Scope & License
 > > * Let’s explore: showing WD and a structure of an item
-> > * Showing relevant examples to the field
+> > * Showing relevant examples to the field:
 > > > * Felix Jacoby: https://reasonator.toolforge.org/?q=Q66145&lang=en
 > > > * Herodotus: https://reasonator.toolforge.org/?q=Q26825&lang=en
 > > > * Ernst Meyer, German historian of classical antiquity: https://www.wikidata.org/wiki/Q1359495
