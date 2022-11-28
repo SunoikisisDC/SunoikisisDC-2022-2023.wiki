@@ -61,17 +61,6 @@ This session introduces [Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_P
 
 > * **Part 5: Q & A**
 
-
-
- 
-
-
-
-### Other resources
-
-* [Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_Page)
-* [Wikidata Help](https://www.wikidata.org/wiki/Help:Contents)
-
 ### Exercise
 
 tba
