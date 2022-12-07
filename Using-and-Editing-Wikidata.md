@@ -31,10 +31,10 @@ This session introduces [Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_P
 > > * Scope & License
 > > * Let’s explore: showing WD and a structure of an item
 > > * Showing relevant examples to the field:
-> > > * Felix Jacoby: https://reasonator.toolforge.org/?q=Q66145&lang=en
-> > > * Herodotus: https://reasonator.toolforge.org/?q=Q26825&lang=en
-> > > * Ernst Meyer, German historian of classical antiquity: https://www.wikidata.org/wiki/Q1359495
 > > > * Alexandros of Aphrodisias, philosopher: https://www.wikidata.org/wiki/Q317146
+> > > * Herodotus: https://www.wikidata.org/wiki/Q26825
+> > > * Felix Jacoby: https://www.wikidata.org/wiki/Q66145
+> > > * Ernst Meyer, German historian of classical antiquity: https://www.wikidata.org/wiki/Q1359495
 > > * The beauty of openness: internal & external tools
 > > * Types of interactions
 
