@@ -7,7 +7,7 @@ Thursday December 8, 2022, starting at 16:00 GMT = 17:00 CET (for 90 minutes)
 
 **Youtube link**: https://youtu.be/uTRpiY4Wpuc
 
-**Slides**: tba
+[**Slides**](https://github.com/SunoikisisDC/SunoikisisDC-2022-2023/blob/main/slides/autumn/5_Intro_to_Wikidata.pdf)
 
 ### Outline
 
