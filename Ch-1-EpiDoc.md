@@ -1,5 +1,5 @@
 ## SunoikisisDC Digital Approaches to Cultural Heritage, Spring 2023
-## Session 1: [Object description and process in EpiDoc](https://github.com/SunoikisisDC/SunoikisisDC-2022-2023/wiki/Ch-1-EpiDoc)
+## Session 1: Object description and process in EpiDoc
 
 Thursday January 19, 2023, starting at 16:00 GMT = 17:00 CET (for 90 minutes)
 
