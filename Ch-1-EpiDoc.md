@@ -11,7 +11,7 @@ Thursday January 19, 2023, starting at 16:00 GMT = 17:00 CET (for 90 minutes)
 
 ### Outline
 
-This session introduces the EpiDoc encoding scheme and toolset for recording and publishing text and descriptions of ancient material texts, in particular on inscriptions and related objects such as papyri, seals, stamps and coins. We discuss the features of an ancient text-bearing object that are important to record in transparent and machine-readable form, including description, history, prior scholarship, translations, process and use of standards. Students will have an opportunity to encode some objects in XML themselves and think about features that are not clearly documented in EpiDoc guidance.
+This session introduces the EpiDoc encoding scheme and toolset for recording and publishing text and descriptions of ancient material texts, in particular on inscriptions and related objects such as papyri, seals, stamps and coins. We discuss the features of an ancient text-bearing object that are important to record in transparent and machine-readable form, including description, history, prior scholarship, translation, process and use of standards. Students will have an opportunity to encode some objects in XML themselves and think about features that are not clearly documented in EpiDoc guidance.
 
 ### Seminar readings
 
