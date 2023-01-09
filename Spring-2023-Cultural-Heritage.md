@@ -2,17 +2,17 @@
 
 **Convened by Gabriel Bodard, Paula Granados García & Rhiannon Lewis**
 
-All sessions start at 17:00 CET/16:00 GMT and last for approx 90 minutes.
+All sessions start at 16:00 GMT/17:00 CET and last 90 minutes.
 
-1. Thu, Jan 19, 2023: tba
-1. Thu, Jan 26, 2023: tba
-1. Thu, Feb 2, 2023: tba
-1. Thu, Feb 9, 2023: tba
-1. Thu, Feb 16, 2023: tba
-1. Thu, Feb 23, 2023: tba
-1. Thu, Mar 2, 2023: tba
-1. Thu, Mar 9, 2023: tba
-1. Thu, Mar 16, 2023: tba
+1. Thu, Jan 19, 2023: [Object description and process in EpiDoc](Ch-1-EpiDoc) (Gabriel Bodard, Martina Filosa, Usama Gad)
+1. Thu, Jan 26, 2023: [Using and Editing Wikipedia](Ch-2-Wikipedia) (Gabriel Bodard, Richard Nevell)
+1. Thu, Feb 2, 2023: [Linked Geographical Data and Annotation](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/6-Linked-Geodata) (Paula Granados García, Valeria Vitale) (from 2022)
+1. Thu, Feb 9, 2023: [GIS and Mapping](Ch-4-GIS) (Justin Colson)
+1. Thu, Feb 16, 2023: [3D Imaging and Scanning](Ch-5-3D-Imaging) (Gabriel Bodard, Alicia Walsh)
+1. Thu, Feb 23, 2023: [Material and IP Restitution](Ch-6-Restitution) (Saima Akhtar, Andrea Wallace)
+1. Thu, Mar 2, 2023: [3D Modelling and Reconstruction](Ch-7-3D-Modelling) (Gabriel Bodard, Orly Lewis)
+1. Thu, Mar 9, 2023: [Museum Collection Data Management and Access](Ch-8-Collection-Data) (Victoria Donnelan, Paula Granados García)
+1. Thu, Mar 16, 2023: [3D Printing and Publishing](Ch-9-3D-Printing) (Gabriel Bodard, Michael Donnay, Thomas Flynn)
 
 ***
 
