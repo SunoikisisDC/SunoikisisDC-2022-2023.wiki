@@ -15,11 +15,19 @@ Thursday January 19, 2023, starting at 16:00 GMT = 17:00 CET (for 90 minutes)
 
 ### Seminar readings
 
-* tba
+1. Victoria Leonard & Sarah E. Bond. 2019. “Advancing Feminism Online.” _Studies in Late Antiquity_ 3.1, 4–16. Available: https://online.ucpress.edu/SLA/article-abstract/3/1/4/83368/Advancing-Feminism-OnlineOnline-Tools-Visibility?redirectedFrom=fulltext
 
 ### Further reading
 
-* tba
+* Bevan, A., Pett, D. et al. 2014. "Citizen Archaeologists. Online Collaborative Research about the Human Past." _Human Computation_ 1:2:185-199 DOI: 10.15346/hc.v1i2.9
+* Dunn, S. & Hedges, M.  2013. "Crowd-sourcing as a Component of Humanities Research Infrastructures." _International Journal of Humanities and Arts Computing_ 7.1, 147-169. Available: http://dx.doi.org/10.3366/ijhac.2013.0086
+* Lala Hajibayova & Kiersten F. Latham. 2017. “Exploring Museum Crowdsourcing Projects through Bordieu’s Lens.” _Knowledge Organization_ 44-7, 506-514. Available: https://www.ergon-verlag.de/isko_ko/downloads/ko_44_2017_7_e.pdf
+* Jones, Lori & Nevell, Richard 2016. "Plagued by doubt and viral misinformation: the need for evidence-based use of historical disease images", _Lancet Infectious Diseases_ 16 (10) https://doi.org/10.1016/S1473-3099(16)30119-0, open access at https://ore.exeter.ac.uk/repository/handle/10871/27873 (A case study of how information can spread online, and the role of crowd-sourcing in verifying and correcting information)
+* Moore, Lucy & Nevell, Richard 2021. "Race, gender, and Wikipedia: how the global encyclopaedia deals with inequality" _Bulletin of the History of Archaeology_ 31 (1) http://doi.org/10.5334/bha-660 (A short piece in a special edition about inequality and race in the histories of archaeology)
+* Orlandi, S. 2016. "Ancient Inscriptions between Citizens and Scholars: The Double Soul of the EAGLE Project." In Romanello M. & Bodard G, _Digital Classics Outside the Echo-Chamber._ London: Ubiquity Press. Available: https://doi.org/10.5334/bat.l
+* Ridge, Mia 2013. "From Tagging to Theorizing: Deepening Engagement with Cultural Heritage through Crowdsourcing." _Curator_ 56.4, 435–450. Available: http://oro.open.ac.uk/39117/
+* Ridge, Mia 2016. Making digital history: The impact of digitality on public participation and scholarly practices in historical research. PhD thesis Open University. Available: http://oro.open.ac.uk/45519/
+* Robbins, K. 2013. "Balancing the scales: exploring the variable effects of collection bias on data collected by the Portable Antiquities Scheme." _Landscapes_ 14.1, 54-72.
 
 ### Other resources
 
