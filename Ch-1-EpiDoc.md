@@ -25,6 +25,9 @@ This session introduces the EpiDoc encoding scheme and toolset for recording and
 * Antonio E. Felle & Norbert Zimmermann. 2014. “Epigraphy, Art History, Archaelogy: A Case of Interaction between Research Projects: The Epigraphic Database Bari (UniBa, Italy) and the Domitilla Projekt (ÖAW, Austria).” In Orlandi, Santucci et al. (edd.) _Information Technologies for Epigraphy and Cultural Heritage Proceedings of the First EAGLE International Conference_. Pp. 95–116. Available: http://www.eagle-network.eu/wp-content/uploads/2015/01/Paris-Conference-Proceedings.pdf
 * Martina Filosa & Alessio Sopracasa. 2020. "Encoding Byzantine Seals: SigiDoc." In _Proceedings of the 9th Conference of AIUCD (15-17 January, 2020)._ Available: https://aiucd2020.unicatt.it/aiucd-Sopracasa_Filosa.pdf
 * Julia Flanders & Scott Hamlin. 2013. "TAPAS: Building a TEI Publishing and Repository Service." _Journal of the Text Encoding Initiative_ 5. Available: https://doi.org/10.4000/jtei.788
+* Gad, U. 2019. “Decolonizing the Troubled Archive of Egyptian Papyri.” _Everyday Orientalism_. Available: https://everydayorientalism.wordpress.com/2019/08/05/decolonizing-papyrology/
+* Mazza, R. 2021. “Descriptions and the Materiality of Texts.” _Qualitative Research_ 21-3, 376-393. Available: http://doi.org/10.1177/1468794121992736
+* Nicola Reggiani. 2017. “Cataloguing Metadata.” in _Digital Papyrology I: Methods, Tools and Trends_. De Gruyter. Pp. 37–117. Available: https://doi.org/10.1515/9783110547474-003
 
 ### Other resources
 
