@@ -11,7 +11,7 @@ Thursday January 26, 2023, starting at 16:00 GMT = 17:00 CET (for 90 minutes)
 
 ### Outline
 
-* tba
+This session introduces the community-edited Wikipedia project, and the ecosystem of open and collaborative resources that surround the largest crowdsourced encyclopaedia on the Web. We focus on issues and challenges, including representation, accuracy, bias, sources and intellectual property, and projects and communities that aim to address inequalities and other problems with the recording especially of historical and classical information in Wikipedia.
 
 ### Seminar readings
 
