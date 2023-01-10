@@ -11,7 +11,7 @@ Thursday March 16, 2023, starting at 16:00 GMT = 17:00 CET (for 90 minutes)
 
 ### Outline
 
-This is the third of three sessions on 3D technologies for cultural heritage, 
+This is the third of three sessions on 3D technologies for cultural heritage, and focuses on the publication, dissemination and embodiment of 3D models. We discuss the web distribution of 3D models of cultural heritage via sites such as [Sketchfab](https://sketchfab.com), which allow both download of models for research or printing, and online display of 3D images as Web, VR or AR environments. 
 
 ### Seminar readings
 
