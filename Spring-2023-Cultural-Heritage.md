@@ -11,7 +11,7 @@ All sessions start at 16:00 GMT/17:00 CET and last 90 minutes.
 1. Thu, Feb 16, 2023: [3D Imaging and Scanning](Ch-5-3D-Imaging) (Gabriel Bodard, Alicia Walsh)
 1. Thu, Feb 23, 2023: [Material and IP Restitution](Ch-6-Restitution) (Saima Akhtar, Andrea Wallace)
 1. Thu, Mar 2, 2023: [3D Modelling and Reconstruction](Ch-7-3D-Modelling) (Gabriel Bodard, Orly Lewis)
-1. Thu, Mar 9, 2023: [Museum Collection Data Management and Access](Ch-8-Collection-Data) (Victoria Donnelan, Paula Granados García)
+1. Thu, Mar 9, 2023: [Museum Collection Data Management and Access](Ch-8-Collection-Data) (Victoria Donnellan, Paula Granados García)
 1. Thu, Mar 16, 2023: [3D Printing and Publishing](Ch-9-3D-Printing) (Gabriel Bodard, Michael Donnay, Thomas Flynn)
 
 ***
