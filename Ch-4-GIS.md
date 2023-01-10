@@ -1,5 +1,5 @@
 ## SunoikisisDC Digital Approaches to Cultural Heritage, Spring 2023
-## Session 4: 
+## Session 4: Geographical Information Systems
 
 Thursday February 9, 2023, starting at 16:00 GMT = 17:00 CET (for 90 minutes)
 
