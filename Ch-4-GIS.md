@@ -3,7 +3,7 @@
 
 Thursday February 9, 2023, starting at 16:00 GMT = 17:00 CET (for 90 minutes)
 
-**Convenors**: Justin Colson (University of London)
+**Convenors**: Justin Colson (University of London), + _tbd_
 
 **Youtube link**: tba
 
