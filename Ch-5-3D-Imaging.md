@@ -39,7 +39,7 @@ This session, the first of three on 3D technologies, introduces concepts and met
 * [Historic England, _Photogrammetric Applications for Cultural Heritage_](https://historicengland.org.uk/images-books/publications/photogrammetric-applications-for-cultural-heritage/heag066-photogrammetric-applications-cultural-heritage/)
 * [Historic Environment Scotland, _Applied Digital Documentation in the Historic Environment_](https://www.historicenvironment.scot/archives-and-research/publications/publication/?publicationId=9b35b799-4221-46fa-80d6-a8a8009d802d)
 * [Recollection Heritage](https://recollectionheritage.com/)
-* [Victoria and Albert Museum, _Reproduction of Art and Cultural Heritage_ (ReACH)]([https://www.vam.ac.uk/research/projects/reach-reproduction-of-art-and-cultural-heritage)
+* [Victoria and Albert Museum, _Reproduction of Art and Cultural Heritage_ (ReACH)](https://www.vam.ac.uk/research/projects/reach-reproduction-of-art-and-cultural-heritage)
 
 ### Exercise
 
