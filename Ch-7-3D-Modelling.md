@@ -53,7 +53,7 @@ This session introduces 3D modelling, the production of a 3D reconstruction of a
 * [Sketchup walkthrough of building roof](https://youtu.be/cObddY_UrXc) (4 min) (Alicia Walsh)
 * [Sketchup walkthrough of texturing](https://youtu.be/I_pR4FhkveM) (4 min) (Alicia Walsh)
 * [Sketchup walkthrough of importing objects](https://youtu.be/woiXq3H1cHc) (4 min) (Alicia Walsh)
-* [Alternative, longer tutorial at SunoikisisDC 2019](https://youtu.be/eEmTyIj38mo?t=3186) (starts at 53:06)
+* [Alternative, longer tutorial at SunoikisisDC 2019](https://youtu.be/eEmTyIj38mo?t=3186) (starts at 53:06) (Valeria Vitale)
 * [Full walkthrough of Ekklesiasterion exercise in Sketchup Make 2017](https://youtu.be/l9BsjNGmxwI) (42 min) (Coré Ferrer-Alcantud)
 
 ### Optional exercise
