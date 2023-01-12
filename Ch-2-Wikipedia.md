@@ -33,7 +33,10 @@ This session introduces the community-edited Wikipedia project, and the ecosyste
 
 ### Other resources
 
-* tba
+* [Wikipedia Help](https://en.wikipedia.org/wiki/Help:Contents)
+* [MediaWiki formatting help](https://www.mediawiki.org/wiki/Help:Formatting)
+* [Digital Classicist Wiki](https://wiki.digitalclassicist.org/)
+* [Editing the Digital Classicist Wiki](https://wiki.digitalclassicist.org/Wiki_editing)
 
 ### Exercise
 
