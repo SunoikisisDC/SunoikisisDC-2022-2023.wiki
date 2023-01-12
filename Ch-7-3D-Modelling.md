@@ -30,10 +30,35 @@ This session introduces 3D modelling, the production of a 3D reconstruction of a
 
 ### Other resources
 
-* [Sketchup Make 2017](https://help.sketchup.com/en/downloading-older-versions)
+* [Sketchup Web](https://www.sketchup.com/products/sketchup-for-web)
 * [The Louvre Aulos on Sketchfab](http://skfb.ly/o7oUB)
 * [ATLOMY - Greco-Roman Anatomy Atlas](https://www.atlomy.com/)
 
 ### Exercise
 
-* tba
+**NB** this exercise was written for Sketchup Make 2017, the free version of the Sketchup Desktop application. This version is now unsupported, but you can still find free downloads of the old version online (e.g. [Mac](https://mac.filehorse.com/download-sketchup-make/old-versions/), [Windows](https://download.cnet.com/SketchUp-Make-2017/3000-6677_4-10257337.html)). If you prefer to use the free [Sketchup Web](https://www.sketchup.com/products/sketchup-for-web) or a 30-day trial version of [Sketchup Pro](https://sketchup.com/plans-and-pricing/sketchup-pro), please feel free but you may find some of the functionality assumed in the tutorial is slightly different or missing. 
+
+1. Following the introductory demo in this week's video and the [PDF instructions by Valeria Vitale](https://github.com/SASDigitalHumanitiesTraining/3D/raw/main/Handouts/Sketchup-Tutorial-VVitale.pdf), work through as much of the model of the Ekklesiasterion of the Iseum in Pompeii as you can. Save your progress regularly!
+1. If you have any problems or other questions, please use the [forum ticket](https://github.com/SunoikisisDC/SunoikisisDC-2022-2023/issues/7) to discuss with your colleagues or classmates.
+
+**Documentation of the Ekklesiasterion model:**
+
+* [PDF with photographic and other documentation for the Ekklesiasterion](https://github.com/SunoikisisDC/SunoikisisDC-2016/blob/master/SunoikisisDC2016_SummerSemester_Slides/08_handout2_documentation.pdf)
+* [Textures for the Ekklesiasterion exercise (zip format)](https://github.com/valeriavitale/Sunoikisis3D/blob/master/EkklesiasterionTextures%20COMPLETE.zip)
+
+**Further video tutorials if needed:**
+
+* [Introduction to Sketchup and some simple actions](https://youtu.be/7qOW0JCEto8) (19 min) (Gabriel Bodard)
+* [Sketchup walkthrough of building](https://youtu.be/9nUNZGgL2Wk) (9 min) (Alicia Walsh)
+* [Sketchup walkthrough of building roof](https://youtu.be/cObddY_UrXc) (4 min) (Alicia Walsh)
+* [Sketchup walkthrough of texturing](https://youtu.be/I_pR4FhkveM) (4 min) (Alicia Walsh)
+* [Sketchup walkthrough of importing objects](https://youtu.be/woiXq3H1cHc) (4 min) (Alicia Walsh)
+* [Alternative, longer tutorial at SunoikisisDC 2019](https://youtu.be/eEmTyIj38mo?t=3186) (starts at 53:06)
+* [Full walkthrough of Ekklesiasterion exercise in Sketchup Make 2017](https://youtu.be/l9BsjNGmxwI) (42 min) (Coré Ferrer-Alcantud)
+
+### Optional exercise
+
+If you completed the practice above, you may like to try modelling another building without such a detailed walkthrough. You will need to find floor-plans, dimensions and preferably photographs in the archaeological literature. If you prefer, you may find some building plans in the two publications herebelow:
+
+1. [Mycaenean Tomb beneath the Middle Stoa](https://www.ascsa.edu.gr/uploads/media/hesperia/147313.pdf); see especially Figure 1 and Plate 1a as the basis for your model.
+1. [Roman Villa Gardens](https://www.cambridge.org/core/books/gardens-of-the-roman-empire/archaeology-of-gardens-in-the-roman-villa/50B1C861F1D148B9DB39056C4AC44A5E/core-reader) pick any of the figures, depending on how ambitious you want to be! (3.2, 3.5, 3.11 may be at the more manageable end of the scale.)
