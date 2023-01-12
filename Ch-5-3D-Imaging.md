@@ -42,4 +42,9 @@ This session, the first of three on 3D technologies, introduces concepts and met
 
 ### Exercise
 
-* tba
+1. Install [Agisoft Metashape](https://www.agisoft.com/downloads/installer/) on your computer, and request a free 30-day [trial license](https://www.agisoft.com/downloads/request-trial/). (NB the trial license is for the professional version, not the standard.)
+1. Choose an object you would like to 3D image—for the purpose of this exercise it can be a heritage object or monument you have access to, or a replica, toy or other suitable object you have at home. Following the suggestions in the live session or the [photogrammetry tutorials](https://github.com/SASDigitalHumanitiesTraining/3D/wiki/Ehrenberg-2021#preliminary-viewing) linked above, use your camera or smartphone to take as many photos as you need to capture the entire surface of the object in overlapping shots.
+1. Transfer the photographs to your computer, making sure to use a compatible file format such as JPEG (not e.g. [the iOS-only HEIF format](https://www.howtogeek.com/327689/how-to-make-your-iphone-use-jpg-and-mp4-files-instead-of-heif-and-hevc/)). Discard any images that are out of focus, over-exposed, or otherwise inadequate. If you are not left with enough photos, you may want to take some more.
+1. Import your images to Metashape, and follow the [Metashape walkthrough](https://youtu.be/G-il2Neh928) video to process your photos to a 3D model. You may need to use the lowest quality for the first pass, but can increase to medium (which will take longer, especially on a laptop) if you want sharper results.
+1. Save your project progress after each step, and export your 3D model into a format such as STL or Collada that you can use elsewhere, as we will come back to this in future seminars.
+1. Bring your 3D model along to show in class, and discuss difficulties faced and lessons learned. Think about what metadata you would like to attach to this model?
