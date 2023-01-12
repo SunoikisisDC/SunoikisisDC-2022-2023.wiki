@@ -3,7 +3,7 @@
 
 Thursday February 9, 2023, starting at 16:00 GMT = 17:00 CET (for 90 minutes)
 
-**Convenors**: Justin Colson (University of London), + _tbd_
+**Convenors**: Justin Colson (University of London), Julia Tzvetkova (Sofia University “St. Kliment Ohridski”)
 
 **Youtube link**: tba
 
@@ -31,7 +31,9 @@ Thursday February 9, 2023, starting at 16:00 GMT = 17:00 CET (for 90 minutes)
 
 ### Other resources
 
-* tba
+* [Pleiades Gazetteer](https://pleiades.stoa.org/)
+* [ORBIS](https://orbis.stanford.edu/)
+* [Digital Alas of the Roman Empire](https://imperium.ahlfeldt.se/)
 
 ### Exercise
 
