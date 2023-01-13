@@ -11,7 +11,7 @@ Thursday February 23, 2023, starting at 16:00 GMT = 17:00 CET (for 90 minutes)
 
 ### Outline
 
-In this session we will look at the legal rights and issues relevant to restitution and how digitisation can both complicate and create new opportunities for heritage and intellectual property ownership. We will examine how physical property, digital property and intellectual property are considered (or not) by existing restitution initiatives at national and institutional levels. We will also explore how digitisation itself can result in new forms of data, knowledge, and wealth extraction, leading to digital colonialism. 
+In this session we look at the legal rights and issues relevant to restitution and how digitisation can both complicate and create new opportunities for heritage and intellectual property ownership. We examine how physical property, digital property and intellectual property are considered (or not) by existing restitution initiatives at national and institutional levels. We also explore how digitisation itself can result in new forms of data, knowledge, and wealth extraction, leading to digital colonialism. 
 
 ### Seminar readings
 
