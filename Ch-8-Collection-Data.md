@@ -19,11 +19,16 @@ This session considers the use of data about objects and other museum holdings a
 
 ### Further reading
 
-* tba
+* Robin Boast, Michael Bravo & Ramesh Srinivasan. 2007. “Return to Babel: Emergent diversity, digital resources, and local knowledge.” _The Information Society_ 23-5, 395-403. Available: https://www.researchgate.net/publication/220175635_Return_to_Babel_Emergent_Diversity_Digital_Resources_and_Local_Knowledge
+* Antony Griffiths. 2010. “Collections Online: The Experience of the British Museum.” _Master Drawings_ 48-3, 356–67. Not open access: http://www.jstor.org/stable/25767237.
+* Michael Jones. 2019. “Collections in the Expanded Field: Relationality and the Provenance of Artefacts and Archives.” _Heritage_ 2-1, 884-897. Available: https://doi.org/10.3390/heritage2010059
+* Marijke Kunst. 2017. “Being True to the Catalogue.” In Stijn Schoonderwoerd ed. _Words Matter_. Tropen Museum. Avalilable: https://www.tropenmuseum.nl/sites/default/files/2021-04/words_matter.pdf.pdf
+* Kathleen Lawther. 2023. “People-Centred Cataloguing.” Available: http://www.kathleenlawther.co.uk/wp-content/uploads/2023/01/people-centred-cataloguing-final.pdf
 
 ### Other resources
 
-* tba
+* [British Museum Collection Database](https://www.britishmuseum.org/collection)
+* [Endangered Material Knowledge Programme](https://www.emkp.org/)
 
 ### Exercise
 
