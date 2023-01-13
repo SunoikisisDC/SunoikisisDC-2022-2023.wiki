@@ -27,10 +27,10 @@ In this session we will look at the legal rights and issues relevant to restitut
 * **Sonia Katyal.** 2017. "Technoheritage" 105 California L Rev 1111–1172. Available: https://lawcat.berkeley.edu/search?p=035:[(bepress-path)californialawreview/vol105/iss4/3]
 * **Sarah Powell, Adam Moriarty et al.** (2017). "The 'Open by Default' Journey of Auckland Museum’s Collections Online." _Society Byte_ Aug 2017. Available: https://www.societybyte.swiss/2017/08/21/the-open-by-default-journey-of-auckland-museums-collections-online/
 * **Andrew Prescott & Lorna Hughes.** 2018. “Why Do We Digitize? The Case for Slow Digitization.” _Archive Journal_. Available: http://www.archivejournal.net/essays/why-do-we-digitize-the-case-for-slow-digitization/
-* Laura Sydell. 2018. “3D Scans Help Preserve History, But Who Should Own Them?” Podcast. _All Things Considered, National Public Radio_. Available: https://www.npr.org/sections/alltechconsidered/2018/05/21/609084578/3d-scans-help-preserve-history-but-who-should-own-them
-* Majd Al-Shihabi. 2020. “Using Open Source Tools to Decolonize Map Archives: The Case of Palestine Open Maps.” Presentation. Available: https://bl.iro.bl.uk/work/ns/87e6d3f8-9992-4508-b8aa-3bf618840f98
-* Jane Anderson & Kimberly Christen. 2019. “Toward slow archives.” _Archival Science_ 19.2, 87-116. Available: https://doi.org/10.1007/s10502-019-09307-x
-* Jane Anderson & Kimberly Christen. 2019. “Decolonizing Attribution: Traditions of Exclusion.” _Journal of Radical Librarianship_ 5. 113-52. Available: https://journal.radicallibrarianship.org/index.php/journal/article/view/38/45
+* **Laura Sydell.** 2018. “3D Scans Help Preserve History, But Who Should Own Them?” Podcast. _All Things Considered, National Public Radio_. Available: https://www.npr.org/sections/alltechconsidered/2018/05/21/609084578/3d-scans-help-preserve-history-but-who-should-own-them
+* **Majd Al-Shihabi.** 2020. “Using Open Source Tools to Decolonize Map Archives: The Case of Palestine Open Maps.” Presentation. Available: https://bl.iro.bl.uk/work/ns/87e6d3f8-9992-4508-b8aa-3bf618840f98
+* **Jane Anderson & Kimberly Christen.** 2019. “Toward slow archives.” _Archival Science_ 19.2, 87-116. Available: https://doi.org/10.1007/s10502-019-09307-x
+* **Jane Anderson & Kimberly Christen.** 2019. “Decolonizing Attribution: Traditions of Exclusion.” _Journal of Radical Librarianship_ 5. 113-52. Available: https://journal.radicallibrarianship.org/index.php/journal/article/view/38/45
 
 ### Other resources
 
