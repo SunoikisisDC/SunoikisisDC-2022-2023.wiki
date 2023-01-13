@@ -34,10 +34,10 @@ In this session we will look at the legal rights and issues relevant to restitut
 
 ### Other resources
 
-* [The Other Nefertiti] (https://aksioma.org/the.other.nefertiti/)
+* [The Other Nefertiti](https://aksioma.org/the.other.nefertiti/)
 * [Nomad](https://nomad-project.co.uk/)
 * [Palestine Open Maps](https://palopenmaps.org/)
-* [Access for Who?] (https://www.e-flux.com/announcements/478728/access-for-who-podcast-by-open-restitution-africa/)
+* [Access for Who?](https://www.e-flux.com/announcements/478728/access-for-who-podcast-by-open-restitution-africa/)
 
 ### Podcasts
 * [Stuff The British Stole](https://www.abc.net.au/radionational/programs/stuff-the-british-stole/)
