@@ -42,7 +42,7 @@ In this session we will look at the legal rights and issues relevant to restitut
 * [Stuff The British Stole](https://www.abc.net.au/radionational/programs/stuff-the-british-stole/)
 * [Access for Who?](https://www.e-flux.com/announcements/478728/access-for-who-podcast-by-open-restitution-africa/)
 * [99% Invisible, Episode 431: 12 Heads from the Garden of Perfect Brightness](https://99percentinvisible.org/episode/12-heads-from-the-garden-of-perfect-brightness/)
-* [Hyperallergic Art Movements: Talking Digital Colonialism with Morehshin Allahyari](https://hyperallergic.simplecast.com/episodes/digital-colonialism-morehshin-allahyari-d_5WncWg)
+* [Hyperallergic Art Movements, Episode 32: Talking Digital Colonialism with Morehshin Allahyari](https://share.transistor.fm/s/21177d34)
 
 ### Exercise
 
