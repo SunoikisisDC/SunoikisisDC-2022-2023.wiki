@@ -24,6 +24,8 @@ This session considers the use of data about objects and other museum holdings a
 * Michael Jones. 2019. “Collections in the Expanded Field: Relationality and the Provenance of Artefacts and Archives.” _Heritage_ 2-1, 884-897. Available: https://doi.org/10.3390/heritage2010059
 * Marijke Kunst. 2017. “Being True to the Catalogue.” In Stijn Schoonderwoerd ed. _Words Matter_. Tropen Museum. Avalilable: https://www.tropenmuseum.nl/sites/default/files/2021-04/words_matter.pdf.pdf
 * Kathleen Lawther. 2023. “People-Centred Cataloguing.” Available: http://www.kathleenlawther.co.uk/wp-content/uploads/2023/01/people-centred-cataloguing-final.pdf
+* L. Noehrer, A. Gilmore, C. Jay et al. 2021. “The impact of COVID-19 on digital data practices in museums and art galleries in the UK and the US.” _Humanities & Social Sciences Communications_ 8, 236 (2021). Available: https://www.nature.com/articles/s41599-021-00921-8
+* Can Zhao, Michael B. Twidale & David M. Nichols. 2018. “Acquiring metadata to support biographies of museum artefacts.” _Proceedings of the 20th International Conference on Asia-Pacific Digital Libraries_. LNCS 11279. 304-315. Available: https://researchcommons.waikato.ac.nz/bitstream/handle/10289/12264/zhao-acquiring-metadata-icadl-2018.pdf
 
 ### Other resources
 
