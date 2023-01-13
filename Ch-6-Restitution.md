@@ -34,7 +34,8 @@ In this session we will look at the legal rights and issues relevant to restitut
 
 ### Other resources
 
-* tba
+* [The Other Nefertiti] (https://aksioma.org/the.other.nefertiti/)
+* [Nomad](https://nomad-project.co.uk/)
 
 ### Podcasts
 * [Stuff The British Stole](https://www.abc.net.au/radionational/programs/stuff-the-british-stole/)
