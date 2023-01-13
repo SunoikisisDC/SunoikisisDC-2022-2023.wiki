@@ -15,11 +15,11 @@ In this session we will look at the legal rights and issues relevant to restitut
 
 ### Seminar readings
 
-* Mathilde Pavis and Andrea Wallace. 2022. "Recommendations on Digital Restitution and Intellectual Property Restitution." Submission to the Advisory Committee for Guidelines for Collections in Austrian Federal Museums from Colonial Contexts convened by the Federal Ministry of Arts, Culture, Civil Service and Sport (BMKÖS). Available: [  10.5281/zenodo.7305104](https://zenodo.org/record/7305104#.Y8GDL-LP3Ck) 
+* Mathilde Pavis and Andrea Wallace. 2022. "Recommendations on Digital Restitution and Intellectual Property Restitution." Submission to the Advisory Committee for Guidelines for Collections in Austrian Federal Museums from Colonial Contexts convened by the Federal Ministry of Arts, Culture, Civil Service and Sport (BMKÖS). Available: https://zenodo.org/record/7305104#.Y8GDL-LP3Ck
 
 ### Further reading
 
-* tba
+* Susan Douglas and Melanie Hayes. 2019. “Giving Diligence Its Due: Accessing Digital Images in Indigenous Repatriation Efforts.” _Heritage_ 2.2, 1260-1273. Available: https://www.mdpi.com/2571-9408/2/2/81
 
 ### Other resources
 
