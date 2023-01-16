@@ -5,7 +5,7 @@ Thursday March 9, 2023, starting at 16:00 GMT = 17:00 CET (for 90 minutes)
 
 **Convenors**: Victoria Donnellan (British Museum), Paula Granados García (British Museum, Endangered Material Knowledge Programme)
 
-**Youtube link**: tba
+**Youtube link**: https://youtu.be/hLVyFX2uIZQ
 
 **Slides**: tba
 
