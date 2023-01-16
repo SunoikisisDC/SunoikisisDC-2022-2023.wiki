@@ -5,7 +5,7 @@ Thursday March 16, 2023, starting at 16:00 GMT = 17:00 CET (for 90 minutes)
 
 **Convenors**: Gabriel Bodard (University of London), Michael Donnay (University of London), Thomas Flynn (Sketchfab)
 
-**Youtube link**: tba
+**Youtube link**: https://youtu.be/WKOYlRTjaI8
 
 **Slides**: tba
 
