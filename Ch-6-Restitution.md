@@ -5,7 +5,7 @@ Thursday February 23, 2023, starting at 16:00 GMT = 17:00 CET (for 90 minutes)
 
 **Convenors**: Saima Akhtar (Barnard College), Andrea Wallace (University of Exeter)
 
-**Youtube link**: tba
+**Youtube link**: https://youtu.be/ybHKcb8ZGOs
 
 **Slides**: tba
 
