@@ -11,7 +11,7 @@ Thursday February 9, 2023, starting at 16:00 GMT = 17:00 CET (for 90 minutes)
 
 ### Outline
 
-This session introduces Geographic Information Systems (GIS) and illustrates how it can be used to explore spatial patterns in cultural heritage datasets. We begin with an overview of the basic building blocks of GIS, including raster and vector data types, spatial vs. attribute data, and coordinate reference systems. We showcase two short case studies, involving the use of GIS with ancient spatial data. A hands-on exercise for learners to take away and try for themselves is also described, with further reference to external tutorials.
+This session introduces Geographic Information Systems (GIS) and illustrates how it can be used to explore spatial patterns in cultural heritage datasets. We begin with an overview of the basic building blocks of GIS, including raster and vector data types, spatial vs. attribute data, and coordinate reference systems. We include concrete case studies involving the use of GIS with ancient spatial data. A hands-on exercise for learners to take away and try for themselves is also described, with further reference to external tutorials.
 
 ### Seminar readings
 
