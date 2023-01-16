@@ -5,7 +5,7 @@ Thursday February 16, 2023, starting at 16:00 GMT = 17:00 CET (for 90 minutes)
 
 **Convenors**: Gabriel Bodard (University of London), Alicia Walsh (University of Amsterdam/Recollection Heritage)
 
-**Youtube link**: tba
+**Youtube link**: https://youtu.be/AxTWyZgP_Tg
 
 **Slides**: tba
 
