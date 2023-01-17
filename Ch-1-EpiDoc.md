@@ -3,7 +3,7 @@
 
 Thursday January 19, 2023, starting at 16:00 GMT = 17:00 CET (for 90 minutes)
 
-**Convenors**: Gabriel Bodard (University of London), Martina Filosa (University of Köln), Usama Gad (Ain Shams University, Cairo)
+**Convenors**: Gabriel Bodard (University of London), Martina Filosa (University of Cologne), Usama Gad (Ain Shams University, Cairo)
 
 **Youtube link**: https://youtu.be/o55W_PHlkyI
 
