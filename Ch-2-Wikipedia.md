@@ -15,7 +15,7 @@ This session introduces the community-edited Wikipedia project, and the ecosyste
 
 ### Seminar readings
 
-1. Victoria Leonard & Sarah E. Bond. 2019. “Advancing Feminism Online.” _Studies in Late Antiquity_ 3.1, 4–16. Available: https://online.ucpress.edu/SLA/article-abstract/3/1/4/83368/Advancing-Feminism-OnlineOnline-Tools-Visibility?redirectedFrom=fulltext
+1. Victoria Leonard & Sarah E. Bond. 2019. “Advancing Feminism Online.” _Studies in Late Antiquity_ 3.1, 4–16. Available: https://hcommons.org/deposits/item/hc:23429/
 * Martin Poulter & Waqas Ahmed. 2021. "Representation of Non-Western Cultural Knowledge on Wikipedia: The Case of the Visual Arts" (preprint). Available: https://www.preprints.org/manuscript/202104.0770/v1
 
 ### Further reading
