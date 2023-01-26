@@ -7,7 +7,7 @@ Thursday January 26, 2023, starting at 16:00 GMT = 17:00 CET (for 90 minutes)
 
 **Youtube link**: https://youtu.be/CwrxsrPhdQQ
 
-**Slides**: tba
+**Slides**: [Download slides (PDF)](https://github.com/SunoikisisDC/SunoikisisDC-2022-2023/raw/main/slides/spring/2-Wikipedia.pdf)
 
 ### Outline
 
