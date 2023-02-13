@@ -5,7 +5,7 @@ Thursday February 16, 2023, starting at 16:00 GMT = 17:00 CET (for 90 minutes)
 
 **Convenors**: Gabriel Bodard (University of London), Alicia Walsh (University of Amsterdam/Recollection Heritage)
 
-**Youtube link**: https://youtu.be/AxTWyZgP_Tg
+**Youtube link**: **CANCELLED**
 
 **Slides**: tba
 
@@ -21,7 +21,7 @@ This session, the first of three on 3D technologies, introduces concepts and met
 ### Further reading
 
 * Ryan Baumann, Dorothy Carr Porter and W. Brent Seales. 2008. “The Use of MicroCT in the Study of Archaeological Artefacts.” _9th International Art Conference in Jerusalem on Non-destructive Investigation and Analysis_. Available: http://rfbaumann.com/papers/Israel-EDUCE.pdf
-* A. Bentkowska-Kafel & L. MacDonald, 2017. _Digital Techniques for Documenting and Preserving Cultural Heritage_. Arc Humanities Press.
+* A. Bentkowska-Kafel & L. MacDonald, 2017. _Digital Techniques for Documenting and Preserving Cultural Heritage_. Arc Humanities Press. Available: https://scholarworks.wmich.edu/mip_arc_cdh/1/
 * A. Bevan et al, 2014. _Computer vision, archaeological classification and China's terracotta warriors_ Available: https://www.sciencedirect.com/science/article/pii/S0305440314001927
 * Bonacchi, C. et al. (2014). "Crowd-sourced Archaeological Research: The MicroPasts Project." _Archaeology International_ 17, pp. 61–68. Available: http://hdl.handle.net/1893/27671
 * Di Giuseppantonio Di Franco, P., Galeazzi, F. and Camporesi, C. 2012. “3D Virtual Dig: a 3D Application for Teaching Fieldwork in Archaeology.” _Internet Archaeology_ 32. Available: https://intarch.ac.uk/journal/issue32/difranco_toc.html
