@@ -5,7 +5,7 @@ Thursday February 9, 2023, starting at 16:00 GMT = 17:00 CET (for 90 minutes)
 
 **Convenors**: Justin Colson (University of London), Julia Tzvetkova (Sofia University “St. Kliment Ohridski”)
 
-**Youtube link**: https://youtu.be/5P9DEFSMAUg
+**Youtube link**: CANCELLED
 
 **Slides**: tba
 
