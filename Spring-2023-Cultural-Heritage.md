@@ -8,11 +8,11 @@ All sessions start at 16:00 GMT/17:00 CET and last 90 minutes.
 1. Thu, Jan 26, 2023: [Using and Editing Wikipedia](Ch-2-Wikipedia) (Monica Berti, Gabriel Bodard, Richard Nevell, Katharine Shields)
 1. Thu, Feb 2, 2023: [Linked Geographical Data and Annotation](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/6-Linked-Geodata) (Paula Granados García, Valeria Vitale) (video from 2022)
 1. Thu, Feb 9, 2023: GIS and Mapping **CANCELLED** due to strike action. (See 2022 session on [GIS by Sarah Murray & Rebecca Seifried](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/8-GIS).)
-1. Thu, Feb 16, 2023: 3D Imaging and Scanning **CANCELLED** due to [UCU strike action](https://www.ucu.org.uk/he2022). (See 2022 session on [3D Imaging by Gabriel Bodard, Daniel O'Flynn & Daniel Pett](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/3-3D-imaging).)
+1. Thu, Feb 16, 2023: 3D Imaging and Scanning **CANCELLED** due to strike action. (See 2022 session on [3D Imaging by Gabriel Bodard, Daniel O'Flynn & Daniel Pett](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/3-3D-imaging).)
 1. Thu, Feb 23, 2023: [Physical, Digital and Intellectual Property Restitution](Ch-6-Restitution) (Saima Akhtar, Andrea Wallace)
 1. Thu, Mar 2, 2023: [3D Modelling and Reconstruction](Ch-7-3D-Modelling) (Gabriel Bodard, Orly Lewis)
 1. Thu, Mar 9, 2023: [Museum Collection Data Management and Access](Ch-8-Collection-Data) (Victoria Donnellan, Paula Granados García)
-1. Thu, Mar 16, 2023: [3D Printing and Publishing](Ch-9-3D-Printing) (Gabriel Bodard, Michael Donnay, Thomas Flynn)
+1. Thu, Mar 16, 2023: [3D Printing and Publishing](Ch-9-3D-Printing)  **CANCELLED** due to [UCU strike action](https://www.ucu.org.uk/he2022). (See 2021 session on [Publishing 3D by Tom Flynn, Dinusha Mendis & Alicia Walsh](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/CH7-Publishing-3D).)
 
 ***
 
