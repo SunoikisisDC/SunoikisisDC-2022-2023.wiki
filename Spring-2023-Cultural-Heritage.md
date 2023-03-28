@@ -12,7 +12,7 @@ All sessions start at 16:00 GMT/17:00 CET and last 90 minutes.
 1. Thu, Feb 23, 2023: [Physical, Digital and Intellectual Property Restitution](Ch-6-Restitution) (Saima Akhtar, Andrea Wallace)
 1. Thu, Mar 2, 2023: [3D Modelling and Reconstruction](Ch-7-3D-Modelling) (Gabriel Bodard, Orly Lewis)
 1. Thu, Mar 9, 2023: [Museum Collection Data Management and Access](Ch-8-Collection-Data) (Victoria Donnellan, Paula Granados García)
-1. Thu, Mar 16, 2023: [3D Printing and Publishing](Ch-9-3D-Printing)  **CANCELLED** due to [UCU strike action](https://www.ucu.org.uk/he2022). (See 2021 session on [Publishing 3D by Tom Flynn, Dinusha Mendis & Alicia Walsh](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/CH7-Publishing-3D).)
+1. Thu, Mar 16, 2023: [3D Printing and Publishing](Ch-9-3D-Printing)  **CANCELLED** due to strike action. (See 2021 session on [Publishing 3D by Tom Flynn, Dinusha Mendis & Alicia Walsh](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/CH7-Publishing-3D).)
 
 ***
 
