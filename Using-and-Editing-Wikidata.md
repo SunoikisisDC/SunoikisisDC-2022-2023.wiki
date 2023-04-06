@@ -60,7 +60,3 @@ This session introduces [Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_P
 > > * The future: Wikibase, WikiLambda & WikiFunctions
 
 > * **Part 5: Q & A**
-
-### Exercise
-
-tba
