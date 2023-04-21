@@ -5,7 +5,7 @@
 All sessions start at 17:15 CEST and last 90 minutes.
 
 1. Thu, May 11, 2023: [Using and Editing Wikidata](Using-and-Editing-Wikidata) (Monica Berti, Shani Evanstein Sigalov, and Gabriel Bodard) (Session recorded in Fall 2022)
-2. TBA
+2. Thu, June 8, 2023: [The Digital Classicist Wiki] (Monica Berti, Gabriel Bodard, Joel Kalvesmaki)
 3. TBA
 4. Thu, July 6, 2023: Wikidata for Classicists (Monica Berti and Gabriel Bodard)
 
