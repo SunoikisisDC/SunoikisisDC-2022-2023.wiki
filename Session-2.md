@@ -3,7 +3,7 @@
 
 Thursday June 8, 2023, starting at 17:15 CEST (for 90 minutes)
 
-**Convenors**: Monica Berti (University of Leipzig), Gabriel Bodard (ICS London), Joeal Kalvesmaki (Text Alignment Network)
+**Convenors**: Monica Berti (University of Leipzig), Gabriel Bodard (ICS London), Joel Kalvesmaki (Text Alignment Network)
 
 **Youtube link**: TBA
 
