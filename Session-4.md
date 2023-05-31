@@ -5,7 +5,7 @@ Thursday July 6, 2023, starting at 17:15 CEST (for 90 minutes)
 
 **Convenors**: Monica Berti (University of Leipzig) and Gabriel Bodard (ICS London)
 
-**Youtube link**: TBA
+[**Youtube link**](https://www.youtube.com/live/QkW_oErRjBY?feature=share)
 
 **Slides** TBA
 
