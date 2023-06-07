@@ -65,3 +65,6 @@ The session will address the following topics:
 * Schmidt, Sophie C., Florian Thiery, and Martina Trognitz. 2022. "Practices of Linked Open Data in Archaeology and Their Realisation in Wikidata." Digital 2 (3): 333–64. DOI: [https://doi.org/10.3390/digital2030019](https://doi.org/10.3390/digital2030019).
 * Tharani, Karim. 2021. "Much More than a Mere Technology: A Systematic Review of Wikidata in Libraries." The Journal of Academic Librarianship 47 (2): 102326. DOI: [ https://doi.org/10.1016/j.acalib.2021.102326](https://doi.org/10.1016/j.acalib.2021.102326).
 * Zhu, Lihong, Amanda Xu, Sai Deng, Greta Heng, and Xiaoli Li. 2023. "Entity Management Using Wikidata for Cultural Heritage Information." Cataloging & Classification Quarterly 61 (1): 20–46. DOI: [https://doi.org/10.1080/01639374.2023.2188338](https://doi.org/10.1080/01639374.2023.2188338).
+
+## Exercise
+In order to become familiar with the topics covered in this session, it is suggested to consult the [Wikidata Professional Development Training Modules](https://dashboard.wikiedu.org/training/wikidata-professional).
