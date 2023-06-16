@@ -7,7 +7,7 @@ Thursday June 15, 2023, starting at 17:15 CEST (for 90 minutes)
 
 [**Youtube link**](https://www.youtube.com/live/bCHNG9vbKJg?feature=share)
 
-**Slides** TBA
+[**Slides**](https://github.com/SunoikisisDC/SunoikisisDC-2022-2023/blob/main/slides/summer/Session3_Wikidata_IDEA_project.pdf)
 
 ### Outline
 
