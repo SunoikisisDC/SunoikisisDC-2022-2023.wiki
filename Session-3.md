@@ -73,5 +73,5 @@ In order to become familiar with the topics covered in this session, it is sugge
 * Find a Wikidata item for something you know about. Add references to support existing statements.
 * Want to contribute to the enrichment of Dura data in Wikidata? Consider contributing to IDEA's [citizen science project](https://forms.gle/QCRAUVZS4W2u3QRB9). All you have to be able to do is read scholarly articles in English--our data collection form steps you through the rest.
 * Further, on Open Refine batching to Wikidata:
-   * Documentation links: https://openrefine.org/docs/manual/wikibase/overview; 
+   * Documentation links: https://openrefine.org/docs/manual/wikibase/overview
    * Video tutorial on data cleaning and batch edits with Wikidata: https://www.youtube.com/watch?v=5HlPol_-n3o
